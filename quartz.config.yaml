@@ -247,7 +247,10 @@ plugins:
       position: beforeBody
       priority: 15
       display: all
-  - source: "@quartz-themes/default"
+  - source:
+      name: quartz-themes
+      repo: github:saberzero1/quartz-themes
+     subdir: plugin
     enabled: true
     options:
       theme: material-gruvbox
