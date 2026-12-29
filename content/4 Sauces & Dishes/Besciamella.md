@@ -16,7 +16,7 @@ enableToc: true
 
 **Shapes:**
 
-- [Lasagne](Lasagne.md)
+- [Lasagna Variations](Lasagna%20Variations.md)
 
 MAKES about 3¾ cups (900 ml), enough for one 9 x 13-inch lasagne
 

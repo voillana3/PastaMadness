@@ -1,9 +1,7 @@
 ---
 publish: true
-title: Lasagne
-
+title: Lasagna Variations
 source: Pasta Every Day
-
 tags:
   - sheet
   - recipe

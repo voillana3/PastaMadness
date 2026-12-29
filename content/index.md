@@ -158,7 +158,6 @@ This blog is where I hold onto my thin grip of reality and catalog my notes on p
 - [[Kale & Arugula Pesto]]
 - [[Italian Meat Broth]]
 - [[Lasagna]]
-- [[Lasagne]]
 - [[Lemon-Chive Butter]]
 - [[Ligurian Walnut Sauce (Salsa di Noci)]]
 - [[No-Cook Tomato & Basil Sauce]]
@@ -201,5 +200,6 @@ This blog is where I hold onto my thin grip of reality and catalog my notes on p
 - [[White Fish Ragu with Lemon & Capers]]
 - [[White Sauce with Onions]]
 - [[Wild Mushroom Sauce]]
+- [[Lasagna Variations]]
 
 <!-- SerializedQuery END -->

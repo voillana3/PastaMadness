@@ -10,7 +10,7 @@ enableToc: true
 **Serve with:**
 
 - [[Garganelli]]
-- [[Lasagne]]
+- [[Lasagna Variations]]
 - [[Maltagliati]]
 - [[Hand Cut (Pappardelle, Tagliotelle, Fettuccine, and Tagliolini)|Pappardelle]]
 - [[Potato Gnocchi Dough]]

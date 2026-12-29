@@ -1,7 +1,6 @@
 ---
 publish: true
-title: salt
-
+title: Salt
 tags:
   - basics
 enableToc: true

@@ -21,7 +21,7 @@ enableToc: true
 - [Classic Ravioli](Classic%20Ravioli.md)
 - [Corzetti Stampati](Corzetti%20Stampati.md)
 - [Farfalle](Farfalle.md)
-- [Lasagne](Lasagne.md)
+- [Lasagna Variations](Lasagna%20Variations.md)
 - [Meyer Lemon & Herb Ricotta Gnocchi Dough](Meyer%20Lemon%20&%20Herb%20Ricotta%20Gnocchi%20Dough.md)
 - [Ricotta Gnocchi Dough](Ricotta%20Gnocchi%20Dough.md)
 - [Busiate](Busiate.md)
